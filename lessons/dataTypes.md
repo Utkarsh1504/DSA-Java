@@ -3,46 +3,38 @@ path: "/dataTypes"
 title: "Learn Data Types"
 order: "3A"
 section: "Learn Java"
-description: "Learn java"
+description: "Learn Java"
 icon: "coffee"
 ---
 
-So before knowing what are data types. First let's know what are variable and Constants.
+Before exploring data types, let’s look at variables and constants.
 
 ## Variable
 
-Simply, Variable are placeholder for some data values. when we are creating a variable we are just
-reserving some memory
-locations or reserving some space in memory to store values. In C++, there are different types of variables,eg:
+A variable is a named place to store a value. Here are two examples of variable types in Java.
 
 - **int** stores integers such as 7 or -3.
-- **float** - stores decimal numbers, such as 7.33 or -3.77.
-  etc.
+- **float** stores floating-point numbers such as 7.33f or -3.77f.
 
 ## Constant
 
-As its name suggest **constant**- which does not change, they remain fixed. Basically these are fixed values which
-do not change and it must have to be initialized at the time of creation, we can not assign any new values to
-it later. That's why these are called **literals**, cuz it can not be modified.
+As its name suggests, a **constant** has a fixed value.
+In Java, a variable declared with `final` can be assigned only once.
+A **literal** is a value written directly in the code, such as `7` or `true`.
 
 ## Data Types
 
-Data types are important because each programming language needs different types of data like integers and
-strings, and these data are stored as that data type. Data types are used to define a variable before to use in a
-program, its a constrains that a expression, such as variable or a function, might take.
-In Java, whenever a variable is defined, the compiler(which compiles source code written in a high-level language(Java)
-into a set of machine-language that can be understood by a digital computer's CPU) allocates some memory for that
-variable based on their data-type. It has some types:
+A data type determines which values a variable can hold and which operations you can perform on those values.
 
 ![data-types](./images/dataTypes.png)
 
-There are two types of data types in Java:
+Java has two categories of data types.
 
-1. **Primitive data types**: The primitive data types include boolean, char, byte, short, int, long, float and double. These are pre defined or they are the most basic structure for building more sophisicated data types.they always have a value.
+1. **Primitive data types** include boolean, char, byte, short, int, long, float and double. These predefined types are the building blocks of more complex data types.
 
 2. **Non-primitive data types**: The non-primitive data types or reference data types include Classes, Objects, Interfaces, Strings, and Arrays. They have null as default value.
 
-In Java, all variables must be declared first before they can be used.
+In Java, you must declare a variable before you use it.
 
 # Primitive Data-Type 
 
@@ -61,11 +53,11 @@ These are of `8 types`:
 |float        |0.0f             |4 byte         |
 |double       |0.0d             |8 byte         |
 
-1. **Boolean Data Type** : Variables declared with boolean data type can store only true/false. These are used as flag which checks for a particular conditions. Its size is only 1 bit.
+1. **Boolean Data Type** A boolean variable stores either true or false. It is often used as a flag to indicate whether a condition holds.
 ```java
 boolean a = false;
 ```
-2. **Byte Data Type** : It is 8-bit signed 2's complement integer. Its value-range lies between -128 to 127 (inclusive). Its default value is 0. The byte data type is used to save memory in large arrays where the memory savings is most required. It saves space because a byte is 4 times smaller than an integer. It can also be used in place of "int" data type.
+2. **Byte Data Type** : It is an 8-bit signed 2's complement integer. Its value-range lies between -128 to 127 (inclusive). Its default value is 0. The byte data type is used to save memory in large arrays where the memory savings are most required. It saves space because a byte is 4 times smaller than an integer. It can also be used in place of "int" data type.
 ```java
 byte a = 10;
 byte b = -20;
@@ -85,11 +77,11 @@ int b = -200000;
 long a = 100000L;
 long b = -200000L; 
 ```
-6. **Float Data Type** : It is a single-precision 32-bit IEEE 754 floating point.Its value range is unlimited. It is recommended that we should use float (instead of double) if yweou need to save memory in large arrays of floating point numbers. It should never be used for precise values, such as currency. Its default value is 0.0F.
+6. **Float Data Type** A float is a 32-bit, single-precision IEEE 754 floating-point number. Using floats can save memory in large arrays. The default field value is 0.0f.
 ```java
 float f1 = 234.5f ;
 ```
-7. **Double Data Type** : It is a double-precision 64-bit IEEE 754 floating point. Its value range is unlimited. This is also generally used for decimal values just like float. The double data type also should never be used for precise values, such as currency. Its default value is 0.0d.
+7. **Double Data Type** : It is a double-precision 64-bit IEEE 754 floating-point number. This is also generally used for decimal values just like float. The double data type also should never be used for precise values, such as currency. Its default value is 0.0d.
 ```java
 double d1 = 12.3;
 ```
@@ -108,18 +100,18 @@ This object can have more than one reference variable, and if we make changes on
 
 Let's see some of its types:
 
-1. **Class** : Every class is considered as user-defined data type as a user creates a class. In Java programming, a class is basically a user-defined data type that act as a template for creating objects of identical type. It represents the common properties and actions (functions) of an object.
+1. **Class** : Every class is considered a user-defined data type as a user creates a class. In Java programming, a class is basically a user-defined data type that acts as a template for creating objects of identical type. It represents the common properties and actions (functions) of an object.
 ```java
 public class GitHub
  { 
    // class body.
  }
  ```
-2. **Object** : An object is any real-world thing that has some properties and actions. In other words, an entity that has state and behavior is known as an object. An Object has three characterstics - State, Behaviour and Identity.
+2. **Object** Every object has state, behavior and identity.
 ```java
 Person p = new Person();
 ```
-3. **String** : A String is also a class. It represents a sequence of characters like Shuaib, A123, etc. The simplest way to create a string object is by storing sequence of characters into string type variable.
+3. **String** : A String is also a class. It represents a sequence of characters like Shuaib, A123, etc. The simplest way to create a string object is by assigning a sequence of characters to a String variable.
 ```java
 String str = "India";
 ```
@@ -128,7 +120,7 @@ String str = "India";
 int [] numbers;
 Student [] x; // Student is a name of class.
 ```
-5. **Interface** : An interface is declared like a class but the only difference is that it contains only final variables and method declarations. It is a fully abstract class. It is blue print of a class. It is mechanism in Java to achieve abstraction and multiple inheritance. There can only be abstract methods and variables and no method body.
+5. **Interface** An interface defines a contract that a class can implement. The example below declares a method named `print`.
 ```java
 interface printnum{
     void print();
